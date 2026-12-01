@@ -231,6 +231,8 @@ Builtin plugins use additional libraries:
 
 MIT — see [LICENSE](LICENSE). The Ancroo name and the anchor logo are not covered by this license and remain the property of the author.
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 ---
 
 Built with the help of AI ([Claude](https://claude.ai) by Anthropic).
